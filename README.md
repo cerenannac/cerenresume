@@ -5,7 +5,7 @@ Personal website of **Ceren Annac** — Biology & Computer Science double major 
 Live: [https://cerenannac.com](https://cerenannac.com)
 
 ## What's on the site
-
+ 
 - About & education
 - Research experience and peer-reviewed publication
 - Laboratory experience (expandable by course)
