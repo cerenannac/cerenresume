@@ -1,65 +1,54 @@
-Ceren Annac Resume Website
+# cerenannac.com
 
-This is a personal portfolio and resume website built for **Ceren Annac**, a front-end developer and computer science & biology student. The site features responsive design, a dynamic comment system using **Cloudflare Workers**, and showcases skills, projects, and contact information.
+Personal website of **Ceren Annac** — Biology & Computer Science double major at Long Island University, Brooklyn.
 
-Features
+Live: [https://cerenannac.com](https://cerenannac.com)
 
-- Clean and modern front-end layout (HTML, CSS, JS)
-- Responsive design for all screen sizes
-- Comment system (Guestbook) powered by Cloudflare Workers
-- API interaction with JSON POST/GET
-- Animated skills section
-- Typewriter intro
+## What's on the site
 
-Tech Stack
+- About & education
+- Research experience and peer-reviewed publication
+- Laboratory experience (expandable by course)
+- Projects with category filters
+- Skills, coursework, leadership
+- Contact links and a downloadable CV
+- Guestbook powered by a Cloudflare Worker
+- Light / dark mode, mobile menu, responsive layout
 
-- HTML5 & CSS3
-- JavaScript (Vanilla)
-- Cloudflare Workers (serverless)
-- [Optional] Cloudflare D1 (not used yet)
+## Tech
 
-Live Link
+HTML, CSS and vanilla JavaScript — no build step. Hosted on Cloudflare Pages.
 
-Visit the deployed site:  
-[https://cerenannac.com](https://cerenannac.com)
-
-How to Run Locally
-
-1. Clone this repo:
-   ```
-   git clone https://github.com/cerenannac/cerenresume
-   cd cerenresume
-   ```
-
-2. Open `index.html` in your browser.
-
-3. To simulate API, use a real Worker URL for comment system in `main.js`.
-
-Folder Structure
+## Structure
 
 ```
-/ (root)
+/
 ├── index.html
 ├── style.css
 ├── main.js
-├── cerenpp.jpeg
-├── README.md
+├── assets/
+│   └── Ceren_Annac_CV.pdf
 ├── research.md
-└── (API hosted externally via Cloudflare Worker)
+└── README.md
 ```
 
-Comment System
-
-The comment section uses a Cloudflare Worker hosted at:
+## Run locally
 
 ```
-https://ceren-comments.cerennannac1.workers.dev/comments
+git clone https://github.com/cerenannac/cerenresume
+cd cerenresume
 ```
 
-It supports:
-- `GET` to fetch all comments
-- `POST` to add new comment
+Open `index.html` in a browser (or run `python3 -m http.server` and visit http://localhost:8000).
 
-License
+## Updating the CV
+
+Replace `assets/Ceren_Annac_CV.pdf` with the new file (keep the same name), commit and push. Cloudflare Pages redeploys automatically.
+
+## Guestbook API
+
+`GET /comments` returns all comments, `POST /comments` with `{ "name", "message" }` adds one.
+
+## License
 
 MIT
