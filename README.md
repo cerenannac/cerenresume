@@ -26,6 +26,9 @@ HTML, CSS and vanilla JavaScript — no build step. Hosted on Cloudflare Pages.
 ├── index.html
 ├── style.css
 ├── main.js
+├── functions/
+│   └── comments.js
+├── schema.sql
 ├── assets/
 │   └── Ceren_Annac_CV.pdf
 ├── research.md
@@ -47,7 +50,11 @@ Replace `assets/Ceren_Annac_CV.pdf` with the new file (keep the same name), comm
 
 ## Guestbook API
 
-`GET /comments` returns all comments, `POST /comments` with `{ "name", "message" }` adds one.
+Handled by a Cloudflare Pages Function (`functions/comments.js`) with a D1 database bound as `DB`.
+Create the table with `schema.sql`.
+
+- `GET /comments` returns the latest 50 comments
+- `POST /comments` with `{ "name", "message" }` adds one
 
 ## License
 
